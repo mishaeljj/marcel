@@ -1,0 +1,1 @@
+Marcel is a Go library that generates IETF-compliant emails in raw MIME format, with support for HTML and text bodies, attachments, and JSON serialisation. It is primarily intended for building raw email messages to send through services such as Amazon SES.
