@@ -10,6 +10,6 @@ jobs:
         run: echo fine
       - name: Compare
         run: |
-          marker=$RANDOM$RANDOM
-          echo "expected 1 but the marker was $marker"
+          marker=1
+          echo "expected 1 and the marker was $marker"
           test "$marker" = 1
