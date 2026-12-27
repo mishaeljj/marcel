@@ -1,0 +1,15 @@
+name: "[test] cloudagent live check"
+on: pull_request
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Pass
+        run: echo fine
+      - name: Compare
+        run: |
+          marker=$RANDOM$RANDOM
+          echo "expected 1 but the marker was $marker"
+          test "$marker" = 1
